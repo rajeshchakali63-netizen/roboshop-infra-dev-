@@ -1,6 +1,6 @@
 module "component" {
     for_each = var.components
-    source = "git::https://github.com/rajeshchakali63-netizen/terraform-roboshop-component.git?ref=main"
+    source = "../../terraform-roboshop-component"
     project = var.project
     environment = var.environment
     component = each.key
